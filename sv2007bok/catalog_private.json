@@ -1,0 +1,97 @@
+
+{
+  "catalogVersion": 1,
+  "books": [
+
+    {
+      "id": "swedish_a1",
+      "title": "Swedish A1",
+      "level": "A1",
+      "schemaVersion": "1.0",
+      "contentVersion": 2,
+      "targetLanguage": "sv-SE",
+      "nativeLanguage": "zh-CN",
+      "description": "瑞典语 A1 初级阅读教材",
+      "author": "Rivstart A1 R2007",
+      "updatedAt": "2026-12-06",
+      "downloadUrl": "https://pub-9d124efb151c4992aaec65a233d0d4b8.r2.dev/books/swedish_a1.json",
+      "sha256": "699ddbbb6b01ff3b74bba84d81307ae3f6364ad324b0f329b2a83d3543248898"
+    },
+
+  {
+    "id": "english_a1",
+    "title": "English A1",
+    "level": "A1",
+    "schemaVersion": "1.0",
+    "contentVersion": 1,
+    "targetLanguage": "en-US",
+    "nativeLanguage": "zh-CN",
+    "description": "英语 A1 初级阅读教材",
+    "author": "Rivstart A1 A2 R2007",
+    "updatedAt": "2026-12-06",
+    "downloadUrl": "https://pub-9d124efb151c4992aaec65a233d0d4b8.r2.dev/books/english_a1.json",
+    "sha256": "c5911cecafcb8a42972249e37af29169eb5cab71bf8caace8c42ec3f71bf430f"
+  },
+
+  {
+    "id": "swedish_a1_ar",
+    "title": "Swedish A1",
+    "level": "A1",
+    "schemaVersion": "1.0",
+    "contentVersion": 1,
+    "targetLanguage": "sv-SE",
+    "nativeLanguage": "ar",
+    "description": "كتاب مدرسي لتعلم اللغة السويدية للمبتدئين",
+    "author": "Rivstart A1 A2 R2007",
+    "updatedAt": "2026-12-06",
+    "downloadUrl": "https://pub-9d124efb151c4992aaec65a233d0d4b8.r2.dev/books/swedish_a1_r2007e_arV1.json",
+    "sha256": "E54C19A7E3ED6A0B9BB17AA4084C375DEB7FBA3ACDB3FD93EC7E16C3379A6F2C"
+  },
+
+  {
+    "id": "swedish_a1_en",
+    "title": "Swedish A1 A2",
+    "level": "A1",
+    "schemaVersion": "1.0",
+    "contentVersion": 1,
+    "targetLanguage": "sv-SE",
+    "nativeLanguage": "en-US",
+    "description": "Swedish beginner textbook",
+    "author": "Rivstart A1 A2 R2007",
+    "updatedAt": "2026-12-06",
+    "downloadUrl": "https://github.com/noobopen/myapp-privacy/blob/main/sv2007bok/swedish_a1_r2007e_enV1.json",
+    "sha256": "1704720EF6C026E3ED10BDD27A7CA696604A57178AC6DEB4A470912939460972"
+  },
+
+    {
+    "id": "swedish_a1_es",
+    "title": "Swedish A1",
+    "level": "A1",
+    "schemaVersion": "1.0",
+    "contentVersion": 1,
+    "targetLanguage": "sv-SE",
+    "nativeLanguage": "es-ES",
+    "description": "Libro de texto de sueco para principiantes",
+    "author": "Rivstart A1 A2 R2007",
+    "updatedAt": "2026-12-06",
+    "downloadUrl": "https://github.com/noobopen/myapp-privacy/blob/main/sv2007bok/swedish_a1_r2007e_snV1.json",
+    "sha256": "C5BFBAE73A06A0EE05F7EA39ABD1A582A53EAF07DB21CD4C28249BE96D800C48"
+  },
+  
+    {
+    "id": "swedish_a1_fr",
+    "title": "Swedish A1",
+    "level": "A1",
+    "schemaVersion": "1.0",
+    "contentVersion": 1,
+    "targetLanguage": "sv-SE",
+    "nativeLanguage": "fr-FR",
+    "description": "Manuel de suédois pour débutants",
+    "author": "Rivstart A1 A2 R2007",
+    "updatedAt": "2026-12-06",
+    "downloadUrl": "https://github.com/noobopen/myapp-privacy/blob/main/sv2007bok/swedish_a1_r2007e_frV1.json",
+    "sha256": "D06473BA8BBFFD64514BD2884FE3102215FB6170EB968AF9AA62F03C8627AB95"
+  }
+
+  ]
+}
